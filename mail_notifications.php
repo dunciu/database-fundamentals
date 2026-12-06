@@ -13,10 +13,10 @@ function send_notification_email($recipient, $subject, $message) {
   $recipient = strtolower(trim((string)$recipient));
   //Only allow sending emails to the specific recipient to avoid sending email to arbitrary addresses
   //Remove this check if you want to allow sending emails to any address
-  if ($recipient !== 'databasecoursework@hotmail.com') {
-    error_log('Notification email blocked by recipient allowlist.');
-    return false;
-  }
+  // if ($recipient !== 'databasecoursework@hotmail.com') {
+  //   error_log('Notification email blocked by recipient allowlist.');
+  //   return false;
+  // }
   
   require_once $autoload_file;
   $mail = new PHPMailer\PHPMailer\PHPMailer(true);
